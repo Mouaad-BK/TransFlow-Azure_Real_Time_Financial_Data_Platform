@@ -423,7 +423,7 @@ The TransFlow platform is composed of several coordinated services:
 | Layer | Technology | Role |
 |---|---|---|
 | Data Sources | PostgreSQL | Transaction data |
-| Data Sources | Stripe Sandbox | Payment transaction data |
+| Data Sources | Stripe Sandbox | transaction data |
 | Streaming | Apache Kafka | Real-time event streaming |
 | Cloud Data Lake | Azure Data Lake Storage Gen2 | Medallion Data Lake |
 | Data Processing | Azure Databricks | PySpark data processing |
