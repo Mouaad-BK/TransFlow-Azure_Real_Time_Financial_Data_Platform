@@ -4,10 +4,6 @@
 
 <h1 align="center">TransFlow — Real-Time Financial Transaction Data Platform</h1>
 
-<p align="center">
-  Real-Time Payment Processing for a Payment Service Provider (PSP)
-</p>
-
 <br>
 
 # 📌 Description
